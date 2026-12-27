@@ -14,11 +14,11 @@ Flow (reverse-engineered from accounts.douban.com.har):
 
 Numbers are read from a numbers file (one per line, '#' comments allowed).
 You are prompted for the path to the numbers file on startup.
-You are asked for the thread count before the run starts (default 10, range 1-500).
+You are asked for the thread count before the run starts (default 10, range 1-100).
 
 Usage:
   python send_otp.py                     # prompts for numbers file path and threads
-  python send_otp.py --threads 200       # skip the thread prompt, use 200 threads
+  python send_otp.py --threads 20        # skip the thread prompt, use 20 threads
   python send_otp.py --numbers-file nums.txt   # skip path prompt
   python send_otp.py 393922852040 ...    # override numbers file with CLI numbers
 Options:
@@ -94,7 +94,7 @@ DEFAULT_NUMBERS = [
     "393519247764", "393516378105", "393202108275",
 ]
 
-THREAD_MIN, THREAD_MAX, THREAD_DEFAULT = 1, 500, 10
+THREAD_MIN, THREAD_MAX, THREAD_DEFAULT = 1, 100, 10
 
 
 # --------------------------------------------------------------------------- #
